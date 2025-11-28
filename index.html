@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Layout</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom sticky-top">
+        <div class="container-fluid py-2" style="max-width: 1400px;">
+            <a class="navbar-brand d-flex align-items-center me-4 fw-bold fs-5 text-dark" href="#"><img
+                    src="./assets/logo-colored.png" alt="">
+            </a>
+
+            <form class="d-flex flex-grow-1 mx-4">
+                <div class="input-group">
+                    <div class="dropdown">
+                        <button class="btn btn-outline-secondary rounded-0 rounded-start dropdown-toggle" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            All category
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#">Clothing</a></li>
+                        </ul>
+                    </div>
+
+                    <input class="form-control border-start-0" type="search" placeholder="Search" aria-label="Search">
+
+                    <button class="btn btn-primary rounded-0 rounded-end d-flex align-items-center" type="submit">
+                        <i data-feather="search" class="me-1" style="width: 18px; height: 18px;"></i>
+                        Search
+                    </button>
+                </div>
+            </form>
+
+            <div class="d-flex align-items-center ms-auto">
+                <div class="dropdown me-3">
+                    <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        English, USD
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Espanol, EUR</a></li>
+                    </ul>
+                </div>
+
+
+
+                <div class="d-flex">
+                    <a href="#" class="text-center mx-2 text-dark text-decoration-none">
+                        <i data-feather="user" style="width: 20px; height: 20px;"></i><br /><small>Profile</small>
+                    </a>
+                    <a href="#" class="text-center mx-2 text-dark text-decoration-none">
+                        <i data-feather="message-square"
+                            style="width: 20px; height: 20px;"></i><br /><small>Message</small>
+                    </a>
+                    <a href="#" class="text-center mx-2 text-dark text-decoration-none">
+                        <i data-feather="heart" style="width: 20px; height: 20px;"></i><br /><small>Orders</small>
+                    </a>
+                    <a href="#" class="text-center mx-2 text-dark text-decoration-none">
+                        <i data-feather="shopping-cart" style="width: 20px; height: 20px;"></i><br /><small>My
+                            cart</small>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid mt-3" style="max-width: 1400px;">
+
+        <ul class="nav mb-4 border-bottom pb-2">
+            <li class="nav-item"><a class="nav-link text-dark me-3" href="#">All category</a></li>
+            <li class="nav-item"><a class="nav-link text-dark me-3" href="#">Hot offers</a></li>
+            <li class="nav-item"><a class="nav-link text-dark me-3" href="#">Gift boxes</a></li>
+            <li class="nav-item"><a class="nav-link text-dark me-3" href="#">Projects</a></li>
+            <li class="nav-item"><a class="nav-link text-dark me-3" href="#">Menu item</a></li>
+            <li class="nav-item dropdown ms-auto">
+                <a class="nav-link text-dark dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    Help
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Support</a></li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="row">
+
+            <div class="col-lg-3 mb-4">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="list-group list-group-flush p-3">
+                        <a href="#"
+                            class="list-group-item list-group-item-action bg-light text-primary rounded mb-1 border-0">Automobiles</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">Clothes and
+                            wear</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">Home interiors</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">Computer and
+                            tech</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">Tools,
+                            equipments</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">Sports and
+                            outdoor</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">Animal and
+                            pets</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">Machinery
+                            tools</a>
+                        <a href="#" class="list-group-item list-group-item-action text-dark border-0">More category</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 mb-4">
+                <div class="card bg-teal text-white border-0 overflow-hidden h-100"
+                    style="min-height: 400px; background-image: url('https://via.placeholder.com/800x400/99e6b3/555555?text=Electronic+Items+Background'); background-size: cover; background-position: center;">
+                    <div class="card-body d-flex flex-column justify-content-center p-5"
+                        style="background-color: rgba(0, 0, 0, 0.1);">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 mb-4">
+                <div class="d-flex flex-column h-100">
+                    <div class="card p-3 mb-3 text-center shadow-sm">
+                        <img src="./assets/Avatar.png" alt="" style="width: 50px;height: 50px;" class="icon">
+                        <h6 class="mb-2">Hi, user</h6>
+                        <p class="text-muted small">let's get started</p>
+                        <button class="btn btn-primary btn-sm mb-2">Join now</button>
+                        <button class="btn btn-outline-secondary btn-sm">Log in</button>
+                    </div>
+
+                    <div class="bg-orange text-white p-3 mb-3 rounded shadow-sm">
+                        <small>Get US $10 off</small>
+                        <p class="mb-0 fw-bold">with a new supplier</p>
+                    </div>
+
+                    <div class="bg-info-teal text-white p-3 rounded shadow-sm">
+                        <p class="mb-0 fw-bold">Send quotes with supplier preferences</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4 pt-3">
+            <div class="row mb-3">
+                <div class="col-12">
+                    <h5 class="fw-bold">Deals and offers</h5>
+                    <p class="text-muted small">Hygiene equipments</p>
+                </div>
+            </div>
+
+            <div class="row align-items-start">
+                <div class="col-lg-3 col-md-4 d-flex align-items-start mb-4">
+                    <div class="bg-dark text-white p-2 rounded text-center me-2 timer-box">
+                        <div class="h6 mb-0" id="timer-days">04</div>
+                        <small class="small">Days</small>
+                    </div>
+                    <div class="bg-dark text-white p-2 rounded text-center me-2 timer-box">
+                        <div class="h6 mb-0" id="timer-hours">13</div>
+                        <small class="small">Hour</small>
+                    </div>
+                    <div class="bg-dark text-white p-2 rounded text-center me-2 timer-box">
+                        <div class="h6 mb-0" id="timer-mins">34</div>
+                        <small class="small">Min</small>
+                    </div>
+                    <div class="bg-dark text-white p-2 rounded text-center me-2 timer-box">
+                        <div class="h6 mb-0" id="timer-secs">56</div>
+                        <small class="small">Sec</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-9 col-md-8">
+                    <div class="row">
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-4">
+                            <div class="card text-center p-2 border-0 shadow-sm">
+                                <img src="./assets/8.png" class="card-img-top mx-auto mb-2"
+                                    style="height: 100px; object-fit: contain;" alt="Smart watches">
+                                <div class="card-body p-0">
+                                    <p class="small mb-1">Smart watches</p>
+                                    <div class="badge bg-danger text-white rounded-pill p-2 fw-normal"
+                                        style="font-size: 0.75rem;">
+                                        -25%
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-4">
+                            <div class="card text-center p-2 border-0 shadow-sm">
+                                <img src="./assets/7.png" class="card-img-top mx-auto mb-2"
+                                    style="height: 100px; object-fit: contain;" alt="Laptops">
+                                <div class="card-body p-0">
+                                    <p class="small mb-1">Laptops</p>
+                                    <div class="badge bg-danger text-white rounded-pill p-2 fw-normal"
+                                        style="font-size: 0.75rem;">
+                                        -15%
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-4">
+                            <div class="card text-center p-2 border-0 shadow-sm">
+                                <img src="./assets/6.png" class="card-img-top mx-auto mb-2"
+                                    style="height: 100px; object-fit: contain;" alt="GoPro cameras">
+                                <div class="card-body p-0">
+                                    <p class="small mb-1">GoPro cameras</p>
+                                    <div class="badge bg-danger text-white rounded-pill p-2 fw-normal"
+                                        style="font-size: 0.75rem;">
+                                        -40%
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-4">
+                            <div class="card text-center p-2 border-0 shadow-sm">
+                                <img src="./assets/5.png" class="card-img-top mx-auto mb-2"
+                                    style="height: 100px; object-fit: contain;" alt="Headphones">
+                                <div class="card-body p-0">
+                                    <p class="small mb-1">Headphones</p>
+                                    <div class="badge bg-danger text-white rounded-pill p-2 fw-normal"
+                                        style="font-size: 0.75rem;">
+                                        -25%
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-4">
+                            <div class="card text-center p-2 border-0 shadow-sm">
+                                <img src="./assets/6.png" class="card-img-top mx-auto mb-2"
+                                    style="height: 100px; object-fit: contain;" alt="Canon cameras">
+                                <div class="card-body p-0">
+                                    <p class="small mb-1">Canon cameras</p>
+                                    <div class="badge bg-danger text-white rounded-pill p-2 fw-normal"
+                                        style="font-size: 0.75rem;">
+                                        -25%
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="container-fluid mt-5 mb-5" style="max-width: 1400px;">
+        <div class="row border rounded shadow-sm overflow-hidden">
+
+            <div class="col-lg-3 p-0 category-banner-1"
+                style="background-img:url(./assets/left-aside\ \(2\).png) !important;">
+                <div class="p-4 h-100 d-flex flex-column text-dark">
+                    <h4 class="fw-bold ">Home and outdoor</h4>
+                    <button class="btn btn-light mt-2 align-self-center">Source now</button>
+                </div>
+            </div>
+
+            <div class="col-lg-9 p-0">
+                <div class="row g-0">
+                    <div class="col-12 d-flex border-bottom">
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Soft chairs</p>
+                            <p class="small text-muted">From USD 19</p>
+                            <img src="./assets/1.png" alt="Soft chairs" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Sofa & chair</p>
+                            <p class="small text-muted">From USD 19</p>
+                            <img src="./assets/1.png" alt="Sofa & chair" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Kitchen dishes</p>
+                            <p class="small text-muted">From USD 19</p>
+                            <img src="./assets/1.png" alt="Kitchen dishes" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 product-item-container">
+                            <p class="mb-0 fw-semibold">Smart watches</p>
+                            <p class="small text-muted">From USD 19</p>
+                            <img src="./assets/1.png" alt="Smart watches" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                    </div>
+                    <div class="col-12 d-flex">
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Kitchen mixer</p>
+                            <p class="small text-muted">From USD 100</p>
+                            <img src="./assets/image 88.jpg" alt="Kitchen mixer" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Blenders</p>
+                            <p class="small text-muted">From USD 39</p>
+                            <img src="./assets/image 88.jpg" alt="Blenders" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Home appliance</p>
+                            <p class="small text-muted">From USD 19</p>
+                            <img src="./assets/image 88.jpg" alt="Home appliance" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 product-item-container">
+                            <p class="mb-0 fw-semibold">Coffee maker</p>
+                            <p class="small text-muted">From USD 10</p>
+                            <img src="./assets/image 88.jpg" alt="Coffee maker" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container-fluid mb-5" style="max-width: 1400px;">
+        <div class="row border rounded shadow-sm overflow-hidden">
+
+            <div class="col-lg-3 p-0 category-banner-2">
+                <div class="p-4 h-100 d-flex flex-column  text-dark"
+                    style="background-color: rgba(255, 255, 255, 0.7);">
+                    <h4 class="fw-bold">Consumer electronics and gadgets</h4>
+                    <button class="btn btn-light mt-2 align-self-start">Source now</button>
+                </div>
+            </div>
+
+            <div class="col-lg-9 p-0">
+                <div class="row g-0">
+                    <div class="col-12 d-flex border-bottom">
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Smart watches</p>
+                            <p class="small text-muted">From USD 19</p>
+                            <img src="./assets/8.png" alt="Smart watches" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Cameras</p>
+                            <p class="small text-muted">From USD 89</p>
+                            <img src="./assets/6.png" alt="Cameras" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Headphones</p>
+                            <p class="small text-muted">From USD 10</p>
+                            <img src="./assets/5.png" alt="Headphones" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 product-item-container">
+                            <p class="mb-0 fw-semibold">Smart watches</p>
+                            <p class="small text-muted">From USD 90</p>
+                            <img src="./assets/8.png" alt="Smart watches" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                    </div>
+
+                    <div class="col-12 d-flex">
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Gaming set</p>
+                            <p class="small text-muted">From USD 35</p>
+                            <img src="./assets/5.png" alt="Gaming set" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Laptops & PC</p>
+                            <p class="small text-muted">From USD 340</p>
+                            <img src="./assets/7.png" alt="Laptops & PC" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 border-end product-item-container">
+                            <p class="mb-0 fw-semibold">Smartphones</p>
+                            <p class="small text-muted">From USD 19</p>
+                            <img src="./assets/image 23.png" alt="Smartphones" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                        <div class="col-3 p-3 product-item-container">
+                            <p class="mb-0 fw-semibold">Electric kattle</p>
+                            <p class="small text-muted">From USD 240</p>
+                            <img src="./assets/10.png" alt="Electric kattle" class="img-fluid float-end"
+                                style="max-height: 80px;">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid mt-5" style="max-width: 1400px;">
+        <h5 class="fw-bold mb-4">Recommended item</h5>
+
+        <div class="row g-3">
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/66ac8758b171e503e38e7b8c0a5fa03996d5d467.png" class="card-img-top p-3"
+                        alt="T-Shirt" style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">T-Shirt</p>
+                        <p class="text-muted small mb-0">RMB 20.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/a14ab6ac18aa7b0da8ec069e90fab9443221e2f2 (1).jpg" class="card-img-top p-3"
+                        alt="Jacket" style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Jacket</p>
+                        <p class="text-muted small mb-0">RMB 340.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/b720dd65fcc6274edfb7e97f682185ec460b6d4f.png" class="card-img-top p-3"
+                        alt="Blazer" style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Blazer</p>
+                        <p class="text-muted small mb-0">RMB 150.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/3e0d988a895e1e83befccaeafc962783f0de80c5.png" class="card-img-top p-3"
+                        alt="Wallet" style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Wallet</p>
+                        <p class="text-muted small mb-0">RMB 80.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/deea14d78e68b15c28eb29234224b8b2f71d5eb5.png" class="card-img-top p-3"
+                        alt="Backpack" style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Backpack</p>
+                        <p class="text-muted small mb-0">RMB 240.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/8ef134a2fbdc1fec81bd703736016e62fddab16b.png" class="card-img-top p-3"
+                        alt="Shorts" style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Shorts</p>
+                        <p class="text-muted small mb-0">RMB 80.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/5.png" class="card-img-top p-3" alt="Headphones"
+                        style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Headphones</p>
+                        <p class="text-muted small mb-0">RMB 60.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/deea14d78e68b15c28eb29234224b8b2f71d5eb5.png" class="card-img-top p-3"
+                        alt="Small Backpack" style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Small Backpack</p>
+                        <p class="text-muted small mb-0">RMB 110.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/a542fa1c1ebac249f8cba9ff49b0a3c5c89dfbc7.png" class="card-img-top p-3" alt="Pot"
+                        style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Pot</p>
+                        <p class="text-muted small mb-0">RMB 22.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+                <div class="card text-center h-100 border-0 shadow-sm">
+                    <img src="./assets/10.png" class="card-img-top p-3" alt="Kettle"
+                        style="height: 150px; object-fit: contain;">
+                    <div class="card-body p-2">
+                        <p class="card-text small mb-1 fw-bold">Kettle</p>
+                        <p class="text-muted small mb-0">RMB 90.00</p>
+                        <p class="text-muted small">Qingdao, China</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid mt-5" style="max-width: 1400px;">
+        <h5 class="fw-bold mb-4">Hot sales</h5>
+
+        <div class="row g-3">
+            <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card border-0 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <img src="./assets/Mask group.png" class="img-fluid rounded-start h-100" alt="Item 1">
+                        </div>
+                        <div class="col-7">
+                            <div class="card-body p-2">
+                                <p class="small fw-semibold mb-1">Blouses & shirts</p>
+                                <a href="#" class="btn btn-sm btn-link p-0">Source now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card border-0 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <img src="./assets/Mask group (1).png" class="img-fluid rounded-start h-100" alt="Item 2">
+                        </div>
+                        <div class="col-7">
+                            <div class="card-body p-2">
+                                <p class="small fw-semibold mb-1">Color pencils</p>
+                                <a href="#" class="btn btn-sm btn-link p-0">Source now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card border-0 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <img src="./assets/Mask group (3).png" class="img-fluid rounded-start h-100" alt="Item 4">
+                        </div>
+                        <div class="col-7">
+                            <div class="card-body p-2">
+                                <p class="small fw-semibold mb-1">Shipping boxes</p>
+                                <a href="#" class="btn btn-sm btn-link p-0">Source now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card border-0 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <img src="./assets/Mask group.png" class="img-fluid rounded-start h-100" alt="Item 4">
+                        </div>
+                        <div class="col-7">
+                            <div class="card-body p-2">
+                                <p class="small fw-semibold mb-1">Shipping boxes</p>
+                                <a href="#" class="btn btn-sm btn-link p-0">Source now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card border-0 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <img src="./assets/Mask group (1).png" class="img-fluid rounded-start h-100" alt="Item 4">
+                        </div>
+                        <div class="col-7">
+                            <div class="card-body p-2">
+                                <p class="small fw-semibold mb-1">Shipping boxes</p>
+                                <a href="#" class="btn btn-sm btn-link p-0">Source now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card border-0 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <img src="./assets/Mask group (3).png" class="img-fluid rounded-start h-100" alt="Item 4">
+                        </div>
+                        <div class="col-7">
+                            <div class="card-body p-2">
+                                <p class="small fw-semibold mb-1">Shipping boxes</p>
+                                <a href="#" class="btn btn-sm btn-link p-0">Source now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid mt-5 pt-3" style="max-width: 1400px;">
+        <h6 class="fw-bold mb-3 text-muted">Suppliers by region</h6>
+        <div class="row g-3 mb-5">
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                    <img src="./assets/icon.png" class="me-2 fs-4" alt="">
+                    <span class="fw-semibold">Arabic Emirates</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                  <img src="./assets/41045fb1972e45d68802086bd84cb513e501f747.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">United States</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                 <img src="./assets/b8478718292fe0d58fea5b0a42c117e22f308f6e.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">Italy</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                     <img src="./assets/4bdeee2e40758d1d058d5256db7f52ea7665f723.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">DenMark</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                    <img src="./assets/ecfaf4eaff3006f5d8cc40c56c9e21eb9661484c.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">China</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                    <img src="./assets/46fb1676ec598cc24c50c037a822568c77e6eb7d.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">France</span>
+                </a>
+            </div>
+        </div>
+                <div class="row g-3 mb-5">
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                    <img src="./assets/icon.png" class="me-2 fs-4" alt="">
+                    <span class="fw-semibold">Arabic Emirates</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                  <img src="./assets/41045fb1972e45d68802086bd84cb513e501f747.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">United States</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                 <img src="./assets/b8478718292fe0d58fea5b0a42c117e22f308f6e.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">Italy</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                     <img src="./assets/4bdeee2e40758d1d058d5256db7f52ea7665f723.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">DenMark</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                    <img src="./assets/ecfaf4eaff3006f5d8cc40c56c9e21eb9661484c.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">China</span>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="#" class="d-flex align-items-center text-decoration-none text-dark">
+                    <img src="./assets/46fb1676ec598cc24c50c037a822568c77e6eb7d.png" class="me-2 fs-4" alt="" style="width: 28px; height: 20px;">
+                    <span class="fw-semibold">France</span>
+                </a>
+            </div>
+        </div>
+        
+    </section>
+
+    <footer class="bg-light-blue pt-5 pb-3">
+        <div class="container-fluid" style="max-width: 1400px;">
+            <div class="row mb-4">
+                <div class="col-lg-3 mb-4">
+                    <div class="d-flex align-items-center mb-3" >
+                        <img src="./assets/logo-colored.png" alt="" class="h4 mb-0 me-2">
+                       
+                    </div>
+                    <p class="small text-muted">Best solution for your business.</p>
+                    <div class="d-flex small text-muted">
+                        <i data-feather="map-pin" class="me-2" style="width: 16px;"></i>
+                        <p class="mb-0">999 Street, City, Country</p>
+                    </div>
+                    <div class="d-flex small text-muted">
+                        <i data-feather="mail" class="me-2" style="width: 16px;"></i>
+                        <p class="mb-0">info@brand.com</p>
+                    </div>
+                    <div class="d-flex mt-3">
+                        <a href="#" class="text-muted me-3"><i data-feather="facebook" style="width: 20px;"></i></a>
+                        <a href="#" class="text-muted me-3"><i data-feather="twitter" style="width: 20px;"></i></a>
+                        <a href="#" class="text-muted me-3"><i data-feather="instagram" style="width: 20px;"></i></a>
+                        <a href="#" class="text-muted"><i data-feather="linkedin" style="width: 20px;"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-3 col-sm-6 mb-4">
+                    <h6 class="fw-bold mb-3">About</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-muted text-decoration-none">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Careers</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">News & Blog</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 mb-4">
+                    <h6 class="fw-bold mb-3">Partnerships</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-muted text-decoration-none">Supplier Hub</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Affiliate Program</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Wholesale Program</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 col-sm-6 mb-4">
+                    <h6 class="fw-bold mb-3">Information</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-muted text-decoration-none">Help Center</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-sm-6 mb-4">
+                    <h6 class="fw-bold mb-3">Get the App</h6>
+                    <div class="d-flex flex-column">
+                        <img src="./assets/Group.png" alt="App Store"
+                            class="mb-2" style="width: 120px;">
+                        <img src="./assets/Grou.png" alt="Google Play"
+                            style="width: 120px;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-top pt-3 d-flex justify-content-between align-items-center small text-muted">
+                <span>© 2025 Brand. All rights reserved.</span>
+            
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        feather.replace();
+    </script>
+    <script src="app.js"></script>
+</body>
+
+</html>

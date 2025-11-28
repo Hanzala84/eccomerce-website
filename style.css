@@ -1,0 +1,96 @@
+:root {
+    --bs-primary: #007bff; /* Standard Bootstrap Primary */
+    --bs-teal: #20c997;    /* For the Main Banner background */
+    --bs-orange: #ff914d;  /* For the $10 off Utility card */
+    --bs-info-teal: #00b09b; /* For the Supplier Quotes Utility card */
+}
+
+/* Apply custom background colors */
+.bg-teal {
+    background-image: url(./assets/banner\ \(1\).png) !important;
+    background-size: contain;
+}
+
+.bg-orange {
+    background-color: var(--bs-orange) !important;
+}
+
+.bg-info-teal {
+    background-color: var(--bs-info-teal) !important;
+}
+.icon{
+    position: relative;
+    top: 39px;
+    left: 20px;
+}
+
+/* Style for the timer boxes to ensure they look compact */
+.timer-box {
+    width: 60px; /* Adjust size */
+    flex-shrink: 0;
+}
+
+/* Ensure images don't stretch */
+.card-img-top {
+    max-width: 100%;
+}
+/* 2. Utility Classes */
+.bg-blue-dark {
+    background-color: var(--bs-blue-dark) !important;
+}
+
+.bg-teal {
+    background-color: var(--bs-teal) !important;
+}
+
+.bg-orange {
+    background-color: var(--bs-orange) !important;
+}
+
+.bg-info-teal {
+    background-color: var(--bs-info-teal) !important;
+}
+
+.bg-light-blue {
+    /* THIS IS THE BACKGROUND COLOR FOR YOUR MAIN FOOTER SECTION */
+    background-color: var(--bs-light-blue-footer) !important;
+}
+
+/* 3. Category Banner Background Images (for the sections above the footer) */
+
+/* Home and Outdoor Banner */
+.category-banner-1 {
+    background: url('./assets/e569161444be4cfea24366cb3d27cb335105ed84.jpg') no-repeat ;
+    background-size: cover;
+    min-height: 400px; 
+}
+
+/* Consumer Electronics Banner */
+.category-banner-2 {
+    background:url('./assets/2899a4374c8412945ece65003461e7d1b12857d0.png') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
+
+/* 4. Layout and Component Styling */
+
+/* Hover effect for the grid product items in the category sections */
+.product-item-container {
+    transition: background-color 0.2s ease;
+}
+
+.product-item-container:hover {
+    background-color: #f8f9fa; /* Light hover effect */
+    cursor: pointer;
+}
+
+/* Fixed width for the countdown timer boxes */
+.timer-box {
+    width: 65px; 
+}
+
+/* Ensure images don't stretch the card */
+.card-img-top {
+    height: 100px;
+    object-fit: contain;
+}
